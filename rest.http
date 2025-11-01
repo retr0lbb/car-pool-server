@@ -1,0 +1,41 @@
+GET http://localhost:3000/proprietarios
+
+###
+
+POST http://localhost:3000/proprietarios
+Content-Type: application/json
+
+{
+    "nome": "Henrique Barbasa Sampaio",
+    "cpf": "333.333.333-83",
+    "veiculos": [{
+        "placa": "FGBds43",
+        "ano": 2020,
+        "mensalidade": 1300
+    }]
+}
+
+###
+GET http://localhost:3000/proprietarios/6905471332835738c29b664c
+
+### 
+DELETE http://localhost:3000/proprietarios/6905471332835738c29b664c
+
+
+###
+PUT http://localhost:3000/proprietarios/6905471332835738c29b664c
+Content-Type: application/json
+
+{
+    "nome": "HENRIQUE BARBOSA SAMPAIO"
+}
+
+###
+POST http://localhost:3000/proprietarios/6905471332835738c29b664c/car
+Content-Type: application/json
+
+{
+    "placa": "MVVN",
+    "ano": 2002,
+    "mensalidade": 100
+}
